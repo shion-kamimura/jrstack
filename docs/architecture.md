@@ -1,31 +1,47 @@
-# 構成案（暫定）
+# アーキテクチャ
 
-pstackの構造とエンジニアリング思想を参考に、ジュニアエンジニア向けに適応する。Claude Code公式の学習・解説プラグインも参考にする。
+pstackと同様に、中心となるSkillが作業に応じて原則と手順を読み込む構成を採用する。
+
+## 現在の構成
 
 ```text
 skills/
-  jrstack-mode/
+  principle-*/SKILL.md
+  how/SKILL.md
+  why/SKILL.md
+  teach/SKILL.md
+  ...
+  typescript-best-practices/
     SKILL.md
-    modes/
-      learning.md
-      engineering.md
-      delivery.md
-    playbooks/
-      feature.md
-      bug-fix.md
-      refactor.md
-  principle-*/
-  teach/
-  reflect/
-  architect/
-agents/
+    references/patterns.md
 docs/
+LICENSES/
 ```
 
-中心のSkillがモードと作業に応じて必要な原則・手順を参照する。原則とPlaybooksは共通化し、モード固有の指示は差分に限定する。必要な情報を段階的に読み込む構成を参考にする。
+24 Principlesと14 Skillsを実装済み。全一覧は[README](../README.md)を参照。
 
-Skillsを中心とし、Hooksやサブエージェントは必要性を検討して導入する。Hooksの実行とモデルによる指示遵守は区別する。独自ランタイム、MCP、データベースは初期要件としない。
+## 予定する構成
 
-機能開発の手順候補：調査、理解、設計、実装、検証、振り返り。モードに応じて学習介入を変更する。
+```text
+skills/
+  jr-mode/
+    SKILL.md
+    playbooks/
+  principle-*/
+  その他のSkills/
+agents/
+```
 
-個別の原則、Skill名、ホスト別のマニフェスト、実装方式は未確定。既存OSSのコードや指示文を転用する前にライセンスと著作権表示の条件を確認する。
+| 構成要素 | 責務 |
+| --- | --- |
+| jr-mode | 原則・手順の選択、自律性、学習介入、委任 |
+| Principles | 開発作業に共通する品質基準 |
+| Skills | 調査、説明、設計、検証など個別の作業 |
+| Playbooks | 作業種別ごとの手順 |
+| Agents | 委任先の役割と必要な指示 |
+
+必要な情報を段階的に読み込む。学習支援の指示はPrinciplesに混ぜない。Hooksは必要性が明らかになってから検討する。独自ランタイム、MCP、データベース、モード切り替え機構は初期要件としない。
+
+## 未解消の依存関係
+
+arena、swarm、automate-meが参照するjr-modeと、benchmark-checklistが参照する性能関連Playbooksは後続工程で実装する。対応ホスト、マニフェスト、実際の呼び出し方法は未確定。
