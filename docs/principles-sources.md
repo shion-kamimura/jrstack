@@ -42,3 +42,9 @@ PrinciplesはLauren Tanによるpstackの日本語翻訳。MITライセンス全
 | --- | --- | --- |
 | Guard the Context Window | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-guard-the-context-window/SKILL.md) | `0a1d3cfcf4539fe048887174000fecbf2fa40e81` |
 | Never Block on the Human | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-never-block-on-the-human/SKILL.md) | `4f59bdc69f79d536b30b0014a563ed3be05b8b62` |
+
+## Meta
+
+| 原則 | 原文 | blob SHA |
+| --- | --- | --- |
+| Encode Lessons in Structure | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-encode-lessons-in-structure/SKILL.md) | `4a96f77fe70e36cb030f9c5efa142f66877bf58a` |
