@@ -1,6 +1,6 @@
 # Principlesの出典
 
-Core PrinciplesはLauren Tanによるpstackの日本語翻訳。MITライセンス全文は [LICENSES/pstack.txt](../LICENSES/pstack.txt) に保持する。2026-12-01取得。以下は参照したGit blob SHA（コミットSHAではない）。学習指示は追加していない。
+PrinciplesはLauren Tanによるpstackの日本語翻訳。MITライセンス全文は [LICENSES/pstack.txt](../LICENSES/pstack.txt) に保持する。2026-12-01取得。以下は参照したGit blob SHA（コミットSHAではない）。学習指示は追加していない。
 
 | 原則 | 原文 | blob SHA |
 | --- | --- | --- |
@@ -14,3 +14,14 @@ Core PrinciplesはLauren Tanによるpstackの日本語翻訳。MITライセン�
 | Experience First | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-experience-first/SKILL.md) | `5ea51741302cf3af4cc0b90ec70815bd3208dbf2` |
 | Exhaust the Design Space | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-exhaust-the-design-space/SKILL.md) | `395a0839126bb231430a9c9da02ebab5422557d5` |
 | Build the Lever | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-build-the-lever/SKILL.md) | `8f9b5a931b10839ad5ef71ce43d5411c2c7a1f6b` |
+
+## Architecture
+
+| 原則 | 原文 | blob SHA |
+| --- | --- | --- |
+| Model the Domain | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-model-the-domain/SKILL.md) | `88ba012f47bd51b2db0758c657610d56f871e1ba` |
+| Boundary Discipline | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-boundary-discipline/SKILL.md) | `95b2209ce7d15ddbca7c2bf6ef3626ffdc8d595e` |
+| Type System Discipline | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-type-system-discipline/SKILL.md) | `852aab0340246c0d0dfd59ea6be962ce40a31272` |
+| Make Operations Idempotent | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-make-operations-idempotent/SKILL.md) | `7c61fe4b203bfae1de7db570af4c57fd0ba0a3d3` |
+| Migrate Callers Then Delete Legacy APIs | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md) | `57ddd7b27d06ba4ee9e2d3811880476a18b88df6` |
+| Separate Before Serializing Shared State | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md) | `6a4c3b876b694097a12003996588f557d2b55d0e` |
