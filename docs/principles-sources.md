@@ -1,0 +1,16 @@
+# Principlesの出典
+
+Core PrinciplesはLauren Tanによるpstackの日本語翻訳。MITライセンス全文は [LICENSES/pstack.txt](../LICENSES/pstack.txt) に保持する。2026-12-01取得。以下は参照したGit blob SHA（コミットSHAではない）。学習指示は追加していない。
+
+| 原則 | 原文 | blob SHA |
+| --- | --- | --- |
+| Laziness Protocol | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-laziness-protocol/SKILL.md) | `016c3c7c8dfffd995c1a02135a62248e6625879b` |
+| Foundational Thinking | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-foundational-thinking/SKILL.md) | `4571b23e34a5037d44c152d966e37650450c9724` |
+| Redesign From First Principles | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-redesign-from-first-principles/SKILL.md) | `5ca5246cbb0fa08884ce17b0d22c117ae1ad67b8` |
+| Attack the Premise | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-attack-the-premise/SKILL.md) | `5ee25b02e701ca3e304122248a412d2372ab097c` |
+| Subtract Before You Add | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-subtract-before-you-add/SKILL.md) | `b8740ba6f06922d8e7ef3b23f9fb16e0fc4a876f` |
+| Minimize Reader Load | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-minimize-reader-load/SKILL.md) | `19dd4876d6e92c04caa2729d37ac87ac126d20ed` |
+| Outcome-Oriented Execution | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-outcome-oriented-execution/SKILL.md) | `c49be0bc74783f0dee013101365ae09b2abb48a2` |
+| Experience First | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-experience-first/SKILL.md) | `5ea51741302cf3af4cc0b90ec70815bd3208dbf2` |
+| Exhaust the Design Space | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-exhaust-the-design-space/SKILL.md) | `395a0839126bb231430a9c9da02ebab5422557d5` |
+| Build the Lever | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-build-the-lever/SKILL.md) | `8f9b5a931b10839ad5ef71ce43d5411c2c7a1f6b` |
