@@ -20,3 +20,9 @@ Lauren Tanによるpstackを翻訳・調整したもの。MITライセンスは 
 | typescript-best-practices/references/patterns.md | [原文](https://github.com/cursor/plugins/blob/main/pstack/skills/typescript-best-practices/references/patterns.md) | `f8dd99b63ecb469a090b8fa0a7e235d3239cb9ec` | 例を整理、非負期間・配列アクセス・satisfiesの説明を修正 |
 | benchmark-checklist/SKILL.md | [原文](https://github.com/cursor/plugins/blob/main/pstack/skills/benchmark-checklist/SKILL.md) | `88546fa684c003625a13d61b975ced97b8fcb90e` | 日本語化、環境依存コマンドを一般化、Playbook参照維持 |
 | technical-writing/SKILL.md | [原文](https://github.com/cursor/plugins/blob/main/pstack/skills/technical-writing/SKILL.md) | `6f53776d935064370738bebe79f9fc8f39987ade` | 日本語に適応、インデントは対象リポジトリの規約に従う |
+
+## Phase 3
+
+| Skill | 原文 | blob SHA | 変更点 |
+| --- | --- | --- | --- |
+| reflect | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) | `e7bcc3aa18174a4103fdafdf947c8098cc0d8e16` | 日本語化、保存先と編集手順を管理元リポジトリに適応、PR・pushは人間の指示時のみ |
