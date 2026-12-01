@@ -25,3 +25,13 @@ PrinciplesはLauren Tanによるpstackの日本語翻訳。MITライセンス全
 | Make Operations Idempotent | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-make-operations-idempotent/SKILL.md) | `7c61fe4b203bfae1de7db570af4c57fd0ba0a3d3` |
 | Migrate Callers Then Delete Legacy APIs | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md) | `57ddd7b27d06ba4ee9e2d3811880476a18b88df6` |
 | Separate Before Serializing Shared State | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md) | `6a4c3b876b694097a12003996588f557d2b55d0e` |
+
+## Verification
+
+| 原則 | 原文 | blob SHA |
+| --- | --- | --- |
+| Prove It Works | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-prove-it-works/SKILL.md) | `1c293b3c3ad0f7cb021858b17e7588d30a0a1acb` |
+| Fix Root Causes | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-fix-root-causes/SKILL.md) | `b5e41168eb5944f583cf1d225e39552a48473dfe` |
+| Sequence work into verifiable units | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-sequence-verifiable-units/SKILL.md) | `3998185a29f287f6f30f0909c98ac4e2af5ddb97` |
+| Test Behavior, Not Implementation | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-test-behavior-not-implementation/SKILL.md) | `094b9427aa64294afd64d83e9495a5ee303631e0` |
+| Explain the Number | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-explain-the-number/SKILL.md) | `7ff00fcf8805872cfb500308ed2bdf5fdd5d6b8b` |
