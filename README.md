@@ -30,3 +30,7 @@
 ## 開発状況
 
 設計・初期開発段階。プラグイン本体は未実装。
+
+## 開発ルール
+
+[開発ルール（GitHub Flow・Conventional Commits）](docs/development-workflow.md)に従う。
