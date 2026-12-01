@@ -26,3 +26,13 @@ Lauren Tanによるpstackを翻訳・調整したもの。MITライセンスは 
 | Skill | 原文 | blob SHA | 変更点 |
 | --- | --- | --- | --- |
 | reflect | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) | `e7bcc3aa18174a4103fdafdf947c8098cc0d8e16` | 日本語化、保存先と編集手順を管理元リポジトリに適応、PR・pushは人間の指示時のみ |
+
+## Phase 4
+
+| Skill | 原文 | blob SHA | 変更点 |
+| --- | --- | --- | --- |
+| arena | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/arena/SKILL.md) | `e908a7c6221cdb06d381b4621e265745955d4b2d` | モデル・ツール指定を一般化、独立実行の制約を明示、jr-mode参照 |
+| in-your-own-words | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/in-your-own-words/SKILL.md) | `4b2a476a9017863032c8dba9d12f0a2026943292` | 日本語訳 |
+| interrogate | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md) | `169f5b478f4cb53a4c5ab6046576034b4b07cfe8` | レビュー用実行主体の選択を一般化、実行証拠を維持 |
+| swarm | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/swarm/SKILL.md) | `cf1deb77e2c7b83f9bda0551430ea166bf062977` | モデル・実行環境を一般化、jr-mode参照 |
+| automate-me | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/automate-me/SKILL.md) | `d22dd320f0638ea7adc90cee58a3a0fa6e07201f` | 履歴範囲を維持、ホスト固有の作成・質問・保存手順を一般化、承認と開発ルールに適応 |
