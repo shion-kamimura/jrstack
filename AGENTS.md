@@ -8,7 +8,7 @@
 
 - [README.md](README.md) と [開発ルール](docs/development-workflow.md) を読む。
 - 対象Issue、現在のブランチ、関連する既存実装・文書を確認する。
-- 設計に関わる作業では [基本思想](docs/philosophy.md)、[開発モード](docs/modes.md)、[構成案](docs/architecture.md)、[ロードマップ](docs/roadmap.md) の関連箇所を読む。
+- 設計に関わる作業では [基本思想](docs/philosophy.md)、[jr-modeの方針](docs/modes.md)、[アーキテクチャ](docs/architecture.md)、[ロードマップ](docs/roadmap.md) の関連箇所を読む。
 - 重要な設計判断やIssueの範囲を超える変更は人間の承認を得る。既存の変更を無断で破棄しない。
 
 ## Issue・PRの運用
@@ -27,7 +27,7 @@
 
 ## 設計・実装方針
 
-- Principlesは全モード共通の品質基準とし、学習支援はModes・Playbooks・Skillsの適切な責務に分離する。
+- Principlesは開発作業に共通する品質基準とし、学習支援はjr-mode・Playbooks・Skillsの適切な責務に分離する。
 - Principlesは独立した `skills/principle-*/SKILL.md` として管理する。
 - pstack由来のPrinciplesは原文を確認し、適用条件と指示の意味を維持して日本語化する。出典、参照リビジョン（blob SHA等）、著作権表示、ライセンス条件を保持する。独自の変更は明示する。
 - Principlesの導入は分類単位でIssue・PRを分ける。

@@ -10,7 +10,7 @@ mainは安定した最新版とし、直接コミットせずPRを経由する�
 
 種別：feat、fix、docs、refactor、test、chore、ci、build、perf、style、revert。
 
-例：`feat/4-learning-mode`、`docs/5-engineering-principles`。
+例：`feat/4-jr-mode`、`docs/5-engineering-principles`。
 
 ## コミット
 
@@ -32,7 +32,7 @@ mainは安定した最新版とし、直接コミットせずPRを経由する�
 | chore | 保守作業 |
 | revert | 変更の取り消し |
 
-例：`feat(mode): Learningモードを追加`。破壊的変更は ! または BREAKING CHANGE フッターで明示する。変更は論理的な単位に分け、無関係な変更を混ぜない。
+例：`feat(mode): jr-modeを追加`。破壊的変更は ! または BREAKING CHANGE フッターで明示する。変更は論理的な単位に分け、無関係な変更を混ぜない。
 
 ## Issue・PR
 
