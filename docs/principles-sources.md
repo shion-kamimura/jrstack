@@ -35,3 +35,10 @@ PrinciplesはLauren Tanによるpstackの日本語翻訳。MITライセンス全
 | Sequence work into verifiable units | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-sequence-verifiable-units/SKILL.md) | `3998185a29f287f6f30f0909c98ac4e2af5ddb97` |
 | Test Behavior, Not Implementation | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-test-behavior-not-implementation/SKILL.md) | `094b9427aa64294afd64d83e9495a5ee303631e0` |
 | Explain the Number | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-explain-the-number/SKILL.md) | `7ff00fcf8805872cfb500308ed2bdf5fdd5d6b8b` |
+
+## Delegation
+
+| 原則 | 原文 | blob SHA |
+| --- | --- | --- |
+| Guard the Context Window | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-guard-the-context-window/SKILL.md) | `0a1d3cfcf4539fe048887174000fecbf2fa40e81` |
+| Never Block on the Human | [SKILL.md](https://github.com/cursor/plugins/blob/main/pstack/skills/principle-never-block-on-the-human/SKILL.md) | `4f59bdc69f79d536b30b0014a563ed3be05b8b62` |
