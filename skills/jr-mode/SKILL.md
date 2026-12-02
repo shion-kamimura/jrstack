@@ -17,7 +17,11 @@ disable-model-invocation: true
 ## 原則・Skills・Playbooksの選択
 
 1. [Principles一覧](../../README.md#principles)から、現在の作業に該当する原則の本文を読む。例えば変更範囲を決めるときは必要十分な変更、API境界を扱うときは境界での検証、動作を主張するときは実成果物による検証の原則を参照する。工程や課題が変わったら選び直す。
-2. 作業に合うPlaybookがこのSkillと同じディレクトリの `playbooks/` に実装されていれば、その本文を読み手順を使う。ディレクトリや該当ファイルがなければ、既存の開発手順と選択した原則・Skillsで進める。
+2. 現在の工程の主目的に合うPlaybookを選び、本文を読み、計画やタスクリストに必要な手順を記録する。性能の計測・改善が主目的なら、依頼が機能追加や不具合修正の形式でも性能向けの手順を選ぶ。工程が変わったら選び直し、該当しなければ既存の開発手順と選択した原則・Skillsで進める。
+   - 新しい振る舞いの追加・拡張は [機能追加](playbooks/feature.md)。
+   - 既存の契約から外れた振る舞いの修正は [不具合修正](playbooks/bug-fix.md)。
+   - 性能回帰や特定のボトルネックの調査・修正は [性能課題](playbooks/perf-issue.md)。
+   - 一つの指標を目標に向けて継続的に改善する場合は [Hillclimb](playbooks/hillclimb.md)。
 3. [Skills一覧](../../README.md#skills)から、必要な個別作業のSkillを読んで適用する。構造や実行経路の調査にはhow、設計理由の調査にはwhy、型・API・モジュール境界の設計にはarchitect、性能値の報告にはbenchmark-checklistを使う。
 
 ## 学習支援
