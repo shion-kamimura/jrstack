@@ -47,7 +47,7 @@ agents/
 
 ## Playbooksの選択
 
-[jr-mode](../skills/jr-mode/SKILL.md) は現在の工程に合う機能追加・不具合修正・性能課題の手順を読む。Playbooksは作業順序と完了条件を定め、個別の調査・設計・計測には関連Skillを参照する。該当するPlaybookがない場合、既存の開発手順と原則・Skillsで進める。
+[jr-mode](../skills/jr-mode/SKILL.md) は現在の工程に合う機能追加・不具合修正・性能課題・Hillclimbの手順を読む。Playbooksは作業順序と完了条件を定め、個別の調査・設計・計測には関連Skillを参照する。該当するPlaybookがない場合、既存の開発手順と原則・Skillsで進める。
 
 ## 未解消の依存関係
 

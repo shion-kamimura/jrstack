@@ -33,4 +33,5 @@ disable-model-invocation: true
 
 ## 関連Playbooks
 
-[性能課題](../jr-mode/playbooks/performance.md) で、変更前のベースラインとの比較と候補を反復評価する場合（Hillclimb）の進め方を確認できる。
+- [性能課題](../jr-mode/playbooks/perf-issue.md) では、ベースラインと修正後の計測値を検証する。
+- [Hillclimb](../jr-mode/playbooks/hillclimb.md) では、失敗数と実処理数を出力する計測基盤を固定前に検証する。

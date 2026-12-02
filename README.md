@@ -8,7 +8,7 @@
 
 ## 開発状況
 
-中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkillsを実装済み。jr-modeは機能追加・不具合修正・性能課題のPlaybooksを参照する。サブエージェント定義、プラグインのパッケージングは今後の工程。インストール手順と対応ホストは実行検証後に記載する。
+中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkillsを実装済み。jr-modeは機能追加・不具合修正・性能課題・HillclimbのPlaybooksを参照する。サブエージェント定義、プラグインのパッケージングは今後の工程。インストール手順と対応ホストは実行検証後に記載する。
 
 ## Skills
 
@@ -78,7 +78,7 @@ jr-modeは明示的に起動し、作業に応じて必要なSkillを参照す�
 
 ## 出典・ライセンス
 
-Lauren Tanによるpstackの原則・SkillsをMITライセンスに基づいて翻訳・調整している。[Principlesの出典](docs/principles-sources.md)、[Skillsの出典と変更点](docs/skills-sources.md)、[pstackのライセンス](LICENSES/pstack.txt)を参照。
+Lauren Tanによるpstackの原則・SkillsをMITライセンスに基づいて翻訳・調整している。[Principlesの出典](docs/principles-sources.md)、[Skillsの出典と変更点](docs/skills-sources.md)、[Playbooksの出典と変更点](docs/playbooks-sources.md)、[pstackのライセンス](LICENSES/pstack.txt)を参照。
 
 学習支援の設計には[Claude CodeのOutput Styles](https://code.claude.com/docs/en/output-styles)も参考にする。
 
