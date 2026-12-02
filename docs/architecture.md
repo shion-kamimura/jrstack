@@ -6,6 +6,7 @@ pstackと同様に、中心となるSkillが作業に応じて原則と手順を
 
 ```text
 skills/
+  jr-mode/SKILL.md
   principle-*/SKILL.md
   how/SKILL.md
   why/SKILL.md
@@ -18,7 +19,7 @@ docs/
 LICENSES/
 ```
 
-24 Principlesと14 Skillsを実装済み。全一覧は[README](../README.md)を参照。
+[jr-mode](../skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkillsを実装済み。全一覧は[README](../README.md)を参照。
 
 ## 予定する構成
 
@@ -44,4 +45,4 @@ agents/
 
 ## 未解消の依存関係
 
-arena、swarm、automate-meが参照するjr-modeと、benchmark-checklistが参照する性能関連Playbooksは後続工程で実装する。対応ホスト、マニフェスト、実際の呼び出し方法は未確定。
+性能関連を含むPlaybooksとサブエージェント定義は後続工程で実装する。該当するPlaybookがない場合、jr-modeは既存の開発手順と原則・Skillsで進める。対応ホスト、マニフェスト、実際の呼び出し方法は未確定。

@@ -8,11 +8,11 @@
 
 ## 開発状況
 
-24 Principlesと14 Skillsの初期実装が完了。中心となるjr-mode、Playbooks、サブエージェント、プラグインのパッケージングは未実装。インストール手順と対応ホストは実行検証後に記載する。
+中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkillsを実装済み。Playbooks、サブエージェント定義、プラグインのパッケージングは今後の工程。インストール手順と対応ホストは実行検証後に記載する。
 
 ## Skills
 
-jr-modeから作業に応じて必要なSkillを参照する構成を予定している。以下は実装済みのSkillと用途。
+jr-modeは明示的に起動し、作業に応じて必要なSkillを参照する。以下は実装済みのSkillと用途。
 
 | Skill | 用途 |
 | --- | --- |
