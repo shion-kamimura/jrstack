@@ -31,7 +31,6 @@ disable-model-invocation: true
 - 差を主張する際に制約が不明、未調整、項目4または7が未確認なら結論不能とし、不足を明記する。
 - PR本文の主要数値は一つに絞り、詳細はリンクする。
 
-## 性能関連Playbooksでの利用予定
+## 関連Playbooks
 
-- Perf issueのベースラインと以降の計測値を検証する。
-- Hillclimbの計測基盤を固定前に検証し、失敗数と実処理数を出力させる。
+[性能課題](../jr-mode/playbooks/performance.md) で、変更前のベースラインとの比較と候補を反復評価する場合（Hillclimb）の進め方を確認できる。
