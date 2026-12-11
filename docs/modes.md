@@ -14,4 +14,4 @@
 
 ## 実装状況
 
-[jr-modeのSkill](../skills/jr-mode/SKILL.md)に自律性と承認、原則・Skills・Playbooksの選択、学習支援、委任の指示を定義した。起動には人間による明示的な指定が必要。ホスト固有の呼び出し形式は対応ホストの検証後に記載する。
+[jr-modeのSkill](../skills/jr-mode/SKILL.md)に自律性と承認、原則・Skills・Playbooksの選択、学習支援、委任の指示を定義した。委任先の役割は [agents/](../agents/) に置く。起動には人間による明示的な指定が必要。ホスト固有の呼び出し形式は対応ホストの検証後に記載する。
