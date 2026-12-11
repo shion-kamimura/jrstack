@@ -8,7 +8,7 @@
 
 ## 開発状況
 
-中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkillsを実装済み。jr-modeは機能追加・不具合修正・性能課題・HillclimbのPlaybooksを参照する。サブエージェント定義、プラグインのパッケージングは今後の工程。インストール手順と対応ホストは実行検証後に記載する。
+中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkills、初期Playbooks、委任先3役割を実装済み。プラグインのパッケージングは今後の工程。インストール手順と対応ホストは実行検証後に記載する。
 
 ## Skills
 
@@ -67,6 +67,16 @@ jr-modeは明示的に起動し、作業に応じて必要なSkillを参照す�
 
 </details>
 
+## Agents
+
+jr-modeから委任する初期の役割。ホストへの登録はパッケージング工程で扱う。
+
+| 役割 | 用途 |
+| --- | --- |
+| [jr-agent](agents/jr-agent.md) | 承認済み範囲の実装・検証 |
+| [investigator](agents/investigator.md) | 読み取り専用の調査 |
+| [critic](agents/critic.md) | 実行証明に限定した批判的レビュー |
+
 ## 設計・開発
 
 - [ビジョン](docs/vision.md)
@@ -78,7 +88,7 @@ jr-modeは明示的に起動し、作業に応じて必要なSkillを参照す�
 
 ## 出典・ライセンス
 
-Lauren Tanによるpstackの原則・SkillsをMITライセンスに基づいて翻訳・調整している。[Principlesの出典](docs/principles-sources.md)、[Skillsの出典と変更点](docs/skills-sources.md)、[Playbooksの出典と変更点](docs/playbooks-sources.md)、[pstackのライセンス](LICENSES/pstack.txt)を参照。
+Lauren Tanによるpstackの原則・SkillsをMITライセンスに基づいて翻訳・調整している。[Principlesの出典](docs/principles-sources.md)、[Skillsの出典と変更点](docs/skills-sources.md)、[Playbooksの出典と変更点](docs/playbooks-sources.md)、[Agentsの出典と変更点](docs/agents-sources.md)、[pstackのライセンス](LICENSES/pstack.txt)を参照。
 
 学習支援の設計には[Claude CodeのOutput Styles](https://code.claude.com/docs/en/output-styles)も参考にする。
 
