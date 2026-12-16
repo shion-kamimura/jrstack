@@ -8,7 +8,7 @@
 
 ## 開発状況
 
-中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkills、初期Playbooks、委任先3役割を実装済み。配布形式は [Agent Plugins](https://agent-plugins.org/)（ルートの `plugin.json`）。構文・内部参照の検証は済み。対応クライアント上の起動確認は[検証記録](docs/verification.md)を参照。
+中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkills、初期Playbooks、委任先3役割を実装済み。配布形式は [Agent Plugins](https://agent-plugins.org/)（ルートの `plugin.json`）と Claude Code の marketplace（`.claude-plugin/marketplace.json`）。構文・内部参照の検証は済み。対応クライアント上の起動確認は[検証記録](docs/verification.md)を参照。
 
 ## インストール（Cursor）
 
@@ -30,6 +30,42 @@ jr-mode は明示起動する（モデルによる自動起動はしない）。
 python3 scripts/verify-package.py
 ```
 
+## インストール（Claude Code）
+
+このリポジトリを marketplace として追加し、プラグインをインストールする。
+
+```bash
+claude plugin marketplace add shion-kamimura/jrstack
+```
+
+```bash
+claude plugin install jrstack@jrstack
+```
+
+セッション内では `/plugin marketplace add shion-kamimura/jrstack` と `/plugin install jrstack@jrstack` でも同じ操作になる。
+
+### 利用側プロジェクトで有効にする
+
+複数の端末やクラウドセッションから同じリポジトリを開発する場合は、利用側リポジトリの `.claude/settings.json` に次を書いてコミットする。端末ごとのインストールが不要になる。
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "jrstack": {
+      "source": {
+        "source": "github",
+        "repo": "shion-kamimura/jrstack"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "jrstack@jrstack": true
+  }
+}
+```
+
+jr-mode は明示起動する（`/jrstack:jr-mode`）。jrstack 自体を変更しながら試すときは `claude --plugin-dir <jrstackのパス>` でローカルの内容を読み込む。
+
 ## 対応範囲
 
 | 範囲 | 状態 |
@@ -37,7 +73,7 @@ python3 scripts/verify-package.py
 | Agent Plugins としての Skills 配布 | 対応（`plugin.json` + `skills/`） |
 | Cursor へのローカルインストール手順 | 文書化済み。UI 上の起動は未確認 |
 | 委任先（`agents/`）のパス参照 | 同梱済み。ホスト登録は未実施 |
-| Claude Code | 未対応（後続） |
+| Claude Code | 対応（`.claude-plugin/marketplace.json`）。Skills・Agents の読み込みを確認 |
 
 詳細と未確認事項は[検証記録](docs/verification.md)、配布形式の選定は[ホスト選定](docs/host-selection.md)。
 

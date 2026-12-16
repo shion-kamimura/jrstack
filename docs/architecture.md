@@ -50,4 +50,4 @@ LICENSES/
 
 ## 配布形式
 
-[Agent Plugins](https://agent-plugins.org/) の `plugin.json` で配布する。選定理由は [ホスト選定](host-selection.md)、検証結果は [verification](verification.md) を参照。Claude Code 向け形式は後続とする。
+[Agent Plugins](https://agent-plugins.org/) の `plugin.json` で配布する。選定理由は [ホスト選定](host-selection.md)、検証結果は [verification](verification.md) を参照。Claude Code には同じリポジトリルートを `.claude-plugin/marketplace.json` で公開する（#45）。
