@@ -1,0 +1,26 @@
+{
+  "name": "jrstack",
+  "owner": {
+    "name": "shion-kamimura",
+    "url": "https://github.com/shion-kamimura"
+  },
+  "metadata": {
+    "description": "jrstack を Claude Code に配布する marketplace。"
+  },
+  "plugins": [
+    {
+      "name": "jrstack",
+      "source": "./",
+      "description": "ジュニアエンジニアがAI駆動開発を通じて技術への理解と設計・判断能力を高めるためのエンジニアリングプラグイン。",
+      "version": "0.1.0",
+      "author": {
+        "name": "shion-kamimura",
+        "url": "https://github.com/shion-kamimura"
+      },
+      "homepage": "https://github.com/shion-kamimura/jrstack",
+      "repository": "https://github.com/shion-kamimura/jrstack",
+      "license": "MIT",
+      "strict": false
+    }
+  ]
+}

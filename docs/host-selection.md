@@ -83,3 +83,14 @@ agents/          # 既存（役割定義。ポータブル成分ではなく同�
 - `version` / `description` / `author` / `license` / `repository` / `keywords`
 
 インストール手順の確定、対応クライアント上の起動検証、README への手順反映は #31 で行う。
+
+## 追記: Claude Code 対応（#45）
+
+利用側リポジトリを複数環境（PC・タブレット・クラウドセッション）から開発する用途で、Claude Code 対応を追加した。
+
+- `.claude-plugin/marketplace.json` を追加し、リポジトリルート（`source: "./"`）を `jrstack` プラグインとして公開する。
+- `.claude-plugin/plugin.json` は置かず、marketplace エントリに `strict: false` でマニフェスト情報を持たせる。Claude Code は既定の `skills/`・`agents/` を自動検出するため、既存構成を変えずに済む。
+- `plugin.json`（Agent Plugins）は変更しない。`name`・`version`・`description`・`license` は両方で揃え、`scripts/verify-package.py` で一致を検証する。
+- 利用側は `.claude/settings.json` の `extraKnownMarketplaces` と `enabledPlugins` で有効化する。
+
+`.claude-plugin/plugin.json` を追加する案は、マニフェストが2つになり二重管理になるため見送った。

@@ -72,6 +72,32 @@ def check_plugin_json() -> None:
     note(f"plugin.json: name={manifest.get('name')} version={manifest.get('version')}")
 
 
+def check_claude_marketplace() -> None:
+    """Confirm the Claude Code marketplace exposes the repo root as the same plugin."""
+    path = ROOT / ".claude-plugin" / "marketplace.json"
+    if not path.is_file():
+        error(".claude-plugin/marketplace.json が無い")
+        return
+    try:
+        marketplace = json.loads(path.read_text(encoding="utf-8"))
+        manifest = json.loads((ROOT / "plugin.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        error(f".claude-plugin/marketplace.json: 読み込めない: {exc}")
+        return
+
+    entries = [p for p in marketplace.get("plugins", []) if p.get("name") == manifest.get("name")]
+    if len(entries) != 1:
+        error(f".claude-plugin/marketplace.json: name={manifest.get('name')!r} のエントリが1件ではない")
+        return
+    entry = entries[0]
+    if entry.get("source") != "./":
+        error(f".claude-plugin/marketplace.json: source がリポジトリルート './' ではない: {entry.get('source')!r}")
+    for key in ("version", "description", "license"):
+        if entry.get(key) != manifest.get(key):
+            error(f".claude-plugin/marketplace.json: {key} が plugin.json と不一致")
+    note(f"marketplace.json: {marketplace.get('name')} -> {entry['name']}@{entry.get('version')}")
+
+
 def check_skills() -> list[Path]:
     skills_dir = ROOT / "skills"
     if not skills_dir.is_dir():
@@ -188,6 +214,7 @@ def check_local_install_layout() -> None:
 
 def main() -> int:
     check_plugin_json()
+    check_claude_marketplace()
     skill_files = check_skills()
     agent_files = check_agents()
     check_playbooks()
