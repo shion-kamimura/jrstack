@@ -8,7 +8,7 @@
 
 ## 開発状況
 
-中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkills、初期Playbooks、委任先3役割を実装済み。プラグインのパッケージングは今後の工程。インストール手順と対応ホストは実行検証後に記載する。
+中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkills、初期Playbooks、委任先3役割を実装済み。配布形式は [Agent Plugins](https://agent-plugins.org/)（ルートの `plugin.json`）。インストール手順と対応クライアント上の動作確認は実行検証後に記載する。
 
 ## Skills
 
@@ -69,7 +69,7 @@ jr-modeは明示的に起動し、作業に応じて必要なSkillを参照す�
 
 ## Agents
 
-jr-modeから委任する初期の役割。ホストへの登録はパッケージング工程で扱う。
+jr-modeから委任する初期の役割。パッケージに同梱しパス参照する。ホストへの委任先登録が必要ならクライアント拡張で足す。
 
 | 役割 | 用途 |
 | --- | --- |
