@@ -5,6 +5,7 @@ pstackと同様に、中心となるSkillが作業に応じて原則と手順を
 ## 現在の構成
 
 ```text
+plugin.json          # Agent Plugins マニフェスト
 skills/
   jr-mode/
     SKILL.md
@@ -45,8 +46,8 @@ LICENSES/
 
 ## 委任先の選択
 
-親は作業に応じて [jr-agent](../agents/jr-agent.md)、[investigator](../agents/investigator.md)、[critic](../agents/critic.md) を選ぶ。詳細は[jr-modeの委任](../skills/jr-mode/SKILL.md#委任)と[Agentsの出典](agents-sources.md)を参照。ホストへの登録名や起動APIはパッケージング工程で定める。
+親は作業に応じて [jr-agent](../agents/jr-agent.md)、[investigator](../agents/investigator.md)、[critic](../agents/critic.md) を選ぶ。詳細は[jr-modeの委任](../skills/jr-mode/SKILL.md#委任)と[Agentsの出典](agents-sources.md)を参照。役割定義はパッケージに同梱しパス参照する。ホストへの委任先登録が必要ならクライアント拡張で足す。
 
-## 未解消の依存関係
+## 配布形式
 
-初期対応ホストの候補比較と推奨は [ホスト選定](host-selection.md) に記録した。マニフェストと実際の呼び出し方法は、選定の承認後にパッケージングし、#31 で検証する。
+[Agent Plugins](https://agent-plugins.org/) の `plugin.json` で配布する。選定理由は [ホスト選定](host-selection.md) を参照。対応クライアント上の起動・参照の検証とインストール手順の README 反映は #31 で行う。Claude Code 向け形式は後続とする。

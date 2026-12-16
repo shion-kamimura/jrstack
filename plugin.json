@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jrstack",
+  "version": "0.1.0",
+  "description": "ジュニアエンジニアがAI駆動開発を通じて技術への理解と設計・判断能力を高めるためのエンジニアリングプラグイン。",
+  "author": {
+    "name": "shion-kamimura",
+    "url": "https://github.com/shion-kamimura"
+  },
+  "homepage": "https://github.com/shion-kamimura/jrstack",
+  "repository": "https://github.com/shion-kamimura/jrstack",
+  "license": "MIT",
+  "keywords": [
+    "jrstack",
+    "jr-mode",
+    "principles",
+    "skills",
+    "playbooks",
+    "learning"
+  ]
+}
