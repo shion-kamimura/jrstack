@@ -8,7 +8,38 @@
 
 ## 開発状況
 
-中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkills、初期Playbooks、委任先3役割を実装済み。配布形式は [Agent Plugins](https://agent-plugins.org/)（ルートの `plugin.json`）。インストール手順と対応クライアント上の動作確認は実行検証後に記載する。
+中心となる[jr-mode](skills/jr-mode/SKILL.md)、24 Principles、14の個別作業向けSkills、初期Playbooks、委任先3役割を実装済み。配布形式は [Agent Plugins](https://agent-plugins.org/)（ルートの `plugin.json`）。構文・内部参照の検証は済み。対応クライアント上の起動確認は[検証記録](docs/verification.md)を参照。
+
+## インストール（Cursor）
+
+ローカルプラグインとして入れる。
+
+```bash
+mkdir -p ~/.cursor/plugins/local
+rm -rf ~/.cursor/plugins/local/jrstack
+git clone https://github.com/shion-kamimura/jrstack.git ~/.cursor/plugins/local/jrstack
+```
+
+Cursor を再起動するか、Command Palette で Developer: Reload Window を実行する。Customize でプラグインと Skills が見えることを確認する。Teams / Enterprise では Local Plugin Imports の許可が必要な場合がある。
+
+jr-mode は明示起動する（モデルによる自動起動はしない）。チャットで jr-mode を指定してから作業する。
+
+構文と内部参照の再確認:
+
+```bash
+python3 scripts/verify-package.py
+```
+
+## 対応範囲
+
+| 範囲 | 状態 |
+| --- | --- |
+| Agent Plugins としての Skills 配布 | 対応（`plugin.json` + `skills/`） |
+| Cursor へのローカルインストール手順 | 文書化済み。UI 上の起動は未確認 |
+| 委任先（`agents/`）のパス参照 | 同梱済み。ホスト登録は未実施 |
+| Claude Code | 未対応（後続） |
+
+詳細と未確認事項は[検証記録](docs/verification.md)、配布形式の選定は[ホスト選定](docs/host-selection.md)。
 
 ## Skills
 
